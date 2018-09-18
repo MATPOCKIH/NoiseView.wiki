@@ -1,3 +1,3 @@
 Welcome to the NoiseView wiki!
 
-![](https://i.imgur.com/m1B7pEY.gifv)
+![](https://i.imgur.com/m1B7pEY.gif)
